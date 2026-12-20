@@ -1,0 +1,5 @@
+# Install everything with:   python -m pip install -r requirements.txt
+opencv-python>=4.8     # reading video files / camera streams, image handling
+fast-alpr[onnx]>=0.4   # finds license plates and reads their characters
+Pillow>=10.0           # shows plate photos in the search screen
+reportlab>=4.0         # makes the PDF reports

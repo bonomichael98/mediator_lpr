@@ -1,0 +1,8 @@
+{
+    "retention_days": 14,
+    "backup_enabled": true,
+    "backup_folder": "C:/Users/Shinl/OneDrive/Desktop/backup",
+    "camera_types": {
+        "1": "Samsung / Wisenet (profile2)"
+    }
+}
